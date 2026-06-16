@@ -19,11 +19,34 @@ export const InputNode = ({ id, data }) => {
       ]}>
       <label>
         Name:
-        <input value={name} onChange={(e) => setName(e.target.value)} />
+        <input
+          style={{
+            width: "100%",
+            marginTop: 4,
+            padding: 8,
+            borderRadius: 6,
+            border: "1px solid #475569",
+            background: "#0f172a",
+            color: "#fff",
+          }}
+          value={name}
+          onChange={(e) => setName(e.target.value)}
+        />
       </label>
       <label>
         Type:
-        <select value={type} onChange={(e) => setType(e.target.value)}>
+        <select
+          style={{
+            width: "100%",
+            marginTop: 4,
+            padding: 8,
+            borderRadius: 6,
+            border: "1px solid #475569",
+            background: "#0f172a",
+            color: "#fff",
+          }}
+          value={type}
+          onChange={(e) => setType(e.target.value)}>
           <option value='Text'>Text</option>
           <option value='File'>File</option>
         </select>

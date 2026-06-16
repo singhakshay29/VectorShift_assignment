@@ -1,10 +1,14 @@
-import { PipelineToolbar } from './toolbar';
-import { PipelineUI } from './ui';
-import { SubmitButton } from './submit';
+import { PipelineToolbar } from "./toolbar";
+import { PipelineUI } from "./ui";
+import { SubmitButton } from "./submit";
 
 function App() {
   return (
-    <div>
+    <div
+      style={{
+        minHeight: "100vh",
+        background: "#0f172a",
+      }}>
       <PipelineToolbar />
       <PipelineUI />
       <SubmitButton />

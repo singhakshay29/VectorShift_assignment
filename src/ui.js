@@ -92,7 +92,7 @@ export const PipelineUI = () => {
 
   return (
     <>
-      <div ref={reactFlowWrapper} style={{ width: "100wv", height: "70vh" }}>
+      <div ref={reactFlowWrapper} style={{ width: "100vw", height: "70vh" }}>
         <ReactFlow
           nodes={nodes}
           edges={edges}
@@ -106,9 +106,20 @@ export const PipelineUI = () => {
           proOptions={proOptions}
           snapGrid={[gridSize, gridSize]}
           connectionLineType='smoothstep'>
-          <Background color='#aaa' gap={gridSize} />
-          <Controls />
-          <MiniMap pannable zoomable />
+          <Background color='#334155' gap={20} />
+          <Controls
+            style={{
+              background: "#1e293b",
+            }}
+          />
+          <MiniMap
+            pannable
+            zoomable
+            style={{
+              background: "#1e293b",
+              borderRadius: 8,
+            }}
+          />
         </ReactFlow>
       </div>
     </>

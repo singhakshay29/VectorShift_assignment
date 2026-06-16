@@ -3,18 +3,39 @@ import { Handle } from "reactflow";
 
 export default function BaseNode({ title, children, handles = [] }) {
   return (
-    <div style={{ width: 200, height: 80, border: "1px solid black" }}>
+    <div
+      style={{
+        width: 240,
+        minHeight: 120,
+        background: "#1e293b",
+        border: "1px solid #334155",
+        borderRadius: "12px",
+        padding: "12px",
+        color: "#f8fafc",
+        boxShadow: "0 8px 24px rgba(0,0,0,.25)",
+      }}>
       {handles.map((handle) => (
         <Handle
           key={handle.id}
           type={handle.type}
           position={handle.position}
           id={handle.id}
-          style={handle.style}
+          style={{
+            ...handle.style,
+            width: 10,
+            height: 10,
+            background: "#3b82f6",
+          }}
         />
       ))}
       <div>
-        <strong>{title}</strong>
+        <strong
+          style={{
+            fontWeight: 600,
+            marginBottom: 10,
+          }}>
+          {title}
+        </strong>
       </div>
 
       <div>{children}</div>

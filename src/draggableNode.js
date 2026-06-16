@@ -13,16 +13,18 @@ export const DraggableNode = ({ type, label }) => {
         className={type}
         onDragStart={(event) => onDragStart(event, type)}
         onDragEnd={(event) => (event.target.style.cursor = 'grab')}
+        onMouseEnter={(e)=>{
+          e.currentTarget.style.transform="translateY(-2px)"
+        }}
         style={{ 
-          cursor: 'grab', 
-          minWidth: '80px', 
-          height: '60px',
-          display: 'flex', 
-          alignItems: 'center', 
-          borderRadius: '8px',
-          backgroundColor: '#1C2536',
-          justifyContent: 'center', 
-          flexDirection: 'column'
+          cursor: "grab",
+          width: 120,
+          height: 70,
+          borderRadius: 12,
+          background: "#1e293b",
+          border: "1px solid #334155",
+          color: "#fff",
+          boxShadow: "0 4px 12px rgba(0,0,0,.25)",
         }} 
         draggable
       >

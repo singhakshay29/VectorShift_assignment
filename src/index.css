@@ -11,3 +11,22 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+.react-flow__controls {
+  background: #1e293b !important;
+  border-radius: 8px;
+}
+
+.react-flow__controls button {
+  background: #1e293b !important;
+  color: white !important;
+}
+
+.toolbar-node {
+  transition: all 0.2s ease;
+}
+
+.toolbar-node:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,.25);
+}
